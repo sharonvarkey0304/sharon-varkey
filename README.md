@@ -68,30 +68,5 @@ Motivated and detail-oriented **Cybersecurity enthusiast** with practical experi
 
 ---
 
-## 📊 GitHub Activity & Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SharonVarkey\&show_icons=true\&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SharonVarkey\&layout=compact\&theme=dark)
-
----
-
-## 🏅 Skills & Focus Badges
-
-![SOC Analyst](https://img.shields.io/badge/SOC_Analyst-0A0A0A?style=for-the-badge)
-![Penetration Testing](https://img.shields.io/badge/Penetration_Testing-darkred?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0A0A0A?style=for-the-badge\&logo=hackaday\&logoColor=green)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge\&logo=linux)
-
----
-
-## 📫 Contact & Professional Links
-
-* 💼 LinkedIn: *(Add LinkedIn URL)*
-* 📧 Email: *(Professional email)*
-* 📍 Availability: UK / India (Entry-level roles)
-
----
 
 > ⚠️ **Disclaimer:** All projects and activities are conducted strictly for educational and ethical purposes in controlled environments.
